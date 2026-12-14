@@ -1,0 +1,12 @@
+{
+  "name": "Boodskap",
+  "version": "0.2.0",
+  "description": "Send values from an ESP32 or ESP8266 to a Boodskap Space, over HTTPS or MQTT.",
+  "keywords": "iot, boodskap, esp32, esp8266, mqtt, http",
+  "repository": { "type": "git", "url": "https://github.com/boodskap/boodskap_next.git" },
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": ["espressif32", "espressif8266"],
+  "headers": "Boodskap.h",
+  "examples": ["examples/*/*.ino"]
+}
